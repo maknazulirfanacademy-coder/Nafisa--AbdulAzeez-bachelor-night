@@ -1,0 +1,10 @@
+-- No database tables are required for the first version.
+-- Supabase Realtime channels carry room presence and game events.
+-- In Supabase Dashboard > Project Settings > API, copy the Project URL
+-- and anon/public key into your local .env file.
+--
+-- Recommended production hardening before public deployment:
+-- 1. Restrict Realtime channel access with private channels and RLS policies.
+-- 2. Validate host authority server-side (Edge Function or database RPC).
+-- 3. Add rate limits and moderation for player names and blessing messages.
+-- 4. Keep the anon key public; NEVER put a service_role key in the browser.
